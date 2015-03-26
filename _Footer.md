@@ -1,0 +1,4 @@
+- Create user
+- StartGame
+- NewGameDuringGame
+- EndGame
